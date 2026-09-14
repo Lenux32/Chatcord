@@ -1,0 +1,11 @@
+# Warnings 
+Look out for users; 
+1. KKK_John - claims to be the owner and hacks everyone. 
+2. Kris - claims to be the co-owner and hacks everyone. 
+3. Hi Guys - spams `lol`. 
+4. qwerty1234 - uses bot spammers.
+5. lolgamer - help created hackcord | chatcord hack gui client.
+6. Y9K/Y@K - spammer that spams the n-word and floods the chat.
+7. catinthehat - spammer that spams the n-word and floods the chat.
+8. testing1324 - uses hack client to crash the server.
+and a bunch of e-daters and pedos. 
