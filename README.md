@@ -8,4 +8,5 @@ Look out for users;
 6. Y9K/Y@K - spammer that spams the n-word and floods the chat.
 7. catinthehat - spammer that spams the n-word and floods the chat.
 8. testing1324 - uses hack client to crash the server.
+9. ee - checker | checks server for 5s-20s then leaves, doesn't say anything. 
 and a bunch of e-daters and pedos. 
