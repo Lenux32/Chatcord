@@ -8,5 +8,10 @@ Look out for users;
 6. Y9K/Y@K - spammer that spams the n-word and floods the chat.
 7. catinthehat - spammer that spams the n-word and floods the chat.
 8. testing1324 - uses hack client to crash the server.
-9. ee - checker | checks server for 5s-20s then leaves, doesn't say anything. 
+9. ee - server checker | checks server for 5s-20s then leaves, doesn't say anything. 
 and a bunch of e-daters and pedos. 
+
+## Most Popular Time of the Day 
+1. Monday - Friday
+2. 7:00 AM - 9:00 AM
+3. 1:00 PM - 2:30 PM 
